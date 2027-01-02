@@ -4385,10 +4385,11 @@ const COMPARE_TOPICS = [
   { id: 'lpa', th: 'Lp(a)', en: 'Lp(a)', rows: { rcpt: [{ th: 'ไม่พบในส่วนของแนวทางที่อ่านได้', en: 'Not found in the part of the guideline that was read' }], esc: ESC_ROWS.lpa, acc: ACC_ROWS.lpa } }
 ];
 
-const APP_VERSION = "v1.7.3";
+const APP_VERSION = "v1.7.4";
 
 const DLD_CHANGELOG = [
-  {
+  {version:"v1.7.4",type:'Feature',typeBadge:'bg-teal-100 text-teal-800 dark:bg-teal-900/60 dark:text-teal-300 border-teal-200 dark:border-teal-700',date:"1 มกราคม 2570 (2027)",dateEn:"January 1, 2027",title:"สีหัวข้อแอป",titleEn:"Title header colour",features:["หัวข้อแอปมีพื้นสีอ่อนตามหมวดของแอปแล้ว"],featuresEn:["The title header now has a soft colour for the app’s topic."],bugs:[],bugsEn:[]},
+{
     version: 'v1.7.3',
     type: 'Feature',
     typeBadge: 'bg-teal-100 text-teal-800 dark:bg-teal-900/60 dark:text-teal-300 border-teal-200 dark:border-teal-700',
